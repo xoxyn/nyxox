@@ -1,0 +1,26 @@
+- title: "Full Stack Engineer"
+  company: "Kyro"
+  type: "Full-time"
+  start: "Apr 2026"
+  end: "Present"
+  duration: "Ongoing"
+  location: "Remote"
+  logo: "Kyro.svg"
+  url: "https://kyro-henna.vercel.app/"
+  description:
+    - "Building the backend, APIs, and developer SDKs for an open-source, self-hosted RAG platform focused on privacy, scalability, and enterprise-ready AI solutions."
+    - ""
+  skills: ["TypeScript", "Postgres", "Svelte", "Docker", "Redis", "LLMs"]
+
+- title: "Internship (hackathon)"
+  company: "ITSA"
+  type: "Full-time"
+  start: "Jun 2024"
+  end: "Aug 2024"
+  duration: "3 mos"
+  location: "Hybrid"
+  logo: "Itsa.png"
+  url: "https://itserviceafrica.com/"
+  description:
+    - "Contributed to the development of backend services during an internship/hackathon program using TypeScript, implementing APIs and supporting core application functionality. Developed a lightweight system monitoring driver for tracking PC health metrics and service status as part of an experimental infrastructure initiative."
+  skills: ["TypeScript", "NestJS", "MongoDB", "C"]
