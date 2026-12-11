@@ -1,5 +1,5 @@
 ---
-title: "About Victor Chinekezi"
+title: ""
 description: "Learn about Victor Chinekezi, a software engineer focused on backend systems, systems programming, AI infrastructure, and developer tooling."
 date: 2021-08-01 09:04:00
 lastmod: 2026-07-29
