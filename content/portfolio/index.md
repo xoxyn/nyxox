@@ -1,5 +1,5 @@
 ---
-title: "SE"
+title: "Portfolio"
 description: "Explore Victor Chinekezi's backend engineering experience, systems programming work, technical projects, education, and hackathon experience."
 ---
 
